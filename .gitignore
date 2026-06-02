@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# repomix
+*repomix-output*
+*repomix.xml*
+*repomix.txt*
+!repomix.config.json
+!.env.example
+
+
